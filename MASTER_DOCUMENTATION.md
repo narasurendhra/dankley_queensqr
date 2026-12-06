@@ -47,3 +47,10 @@ You are the `QR_codes` project. Your primary function is generating premium dyna
 ### 2026-08-25 - V17 Update: Events Redirection Target URL Updated
 - **Routing File:** [events/index.html](file:///C:/Users/rockn/OneDrive/Desktop/Dk_queens/QR_codes/events/index.html) — Updated active event redirect target to `https://www.eventbrite.com/e/1998451944563?aff=oddtdtcreator` for dynamic routing through `https://dankley-queensqr.vercel.app/events`.
 
+
+---
+
+### [2026-12-05] V18 Update: Events Redirection Target URL Updated to 12 Days of Dankley
+- **Routing File:** [events/index.html](file:///C:/Users/rockn/OneDrive/Desktop/Dk_queens/QR_codes/events/index.html) — Updated the active `/events` redirect destination (`<meta http-equiv="refresh">` and JavaScript `window.location.href` fallback) from the ended Dankley 9/13 event (`1998451944563`) to **12 Days of Dankley: Queens Village Holiday Celebration** (Saturday, Dec 12, 2026, 1–5 PM): `https://www.eventbrite.com/e/12-days-of-dankley-queens-village-holiday-celebration-tickets-2005948293344?aff=universalqr`.
+- **Tracking Parameter:** Applied `?aff=universalqr` so Eventbrite analytics distinguish scans of the permanent printed universal Dankley Events QR code (`https://dankley-queensqr.vercel.app/events`) from event-specific in-store flyer QR codes (`?aff=instoreqrflyer`). Physical QR code assets in `qr assets/queens_events/` remain unchanged.
+- **Workspace Sync:** Fast-forwarded local `main` to `origin/main` (`a45326d`) and removed 3 stale OneDrive `-Sammer` conflict copies (`events/index-Sammer.html`, `MASTER_DOCUMENTATION-Sammer.md`, `AGENT_HANDOFF_QR-Sammer.md`).

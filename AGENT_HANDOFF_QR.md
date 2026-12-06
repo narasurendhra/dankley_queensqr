@@ -127,3 +127,7 @@ Do **NOT** regenerate the QR codes if a URL changes. Instead, update the corresp
 ### V17 Update: Events Redirection Target URL Updated (Append-Only Ledger)
 - **Events Redirection Destination Update**: Changed the redirect destination in `events/index.html` to the new Eventbrite tickets page: `https://www.eventbrite.com/e/1998451944563?aff=oddtdtcreator`. Dynamic QR codes pointing to `https://dankley-queensqr.vercel.app/events` now seamlessly forward users to this new event.
 
+
+### V18 Update: Events Redirection Target URL Updated to 12 Days of Dankley (Append-Only Ledger)
+- **Events Redirection Destination Update**: Updated `events/index.html` to forward `https://dankley-queensqr.vercel.app/events` to the **12 Days of Dankley: Queens Village Holiday Celebration** Eventbrite page (Sat, Dec 12, 2026, 1–5 PM) with a dedicated universal QR tracking tag: `https://www.eventbrite.com/e/12-days-of-dankley-queens-village-holiday-celebration-tickets-2005948293344?aff=universalqr`.
+- **No QR Regeneration Required**: Existing printed universal Dankley Events QR codes (`qr assets/queens_events/`) remain untouched and now automatically route scanners to the Dec 12 holiday celebration.
